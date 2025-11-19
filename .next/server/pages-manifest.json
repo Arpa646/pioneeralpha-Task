@@ -1,0 +1,11 @@
+{
+  "/_error": "pages/_error.js",
+  "/CreateTask": "pages/CreateTask.html",
+  "/Account": "pages/Account.html",
+  "/Dashboard": "pages/Dashboard.html",
+  "/Tasks": "pages/Tasks.html",
+  "/UpdateTask": "pages/UpdateTask.html",
+  "/_app": "pages/_app.js",
+  "/_document": "pages/_document.js",
+  "/404": "pages/404.html"
+}

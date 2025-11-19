@@ -1,0 +1,125 @@
+{
+  "version": 3,
+  "pages404": true,
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/account",
+      "regex": "^/account(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/account(?:/)?$"
+    },
+    {
+      "page": "/Account",
+      "regex": "^/Account(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/Account(?:/)?$"
+    },
+    {
+      "page": "/account1",
+      "regex": "^/account1(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/account1(?:/)?$"
+    },
+    {
+      "page": "/CreateTask",
+      "regex": "^/CreateTask(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/CreateTask(?:/)?$"
+    },
+    {
+      "page": "/Dashboard",
+      "regex": "^/Dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/Dashboard(?:/)?$"
+    },
+    {
+      "page": "/login",
+      "regex": "^/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/login(?:/)?$"
+    },
+    {
+      "page": "/register",
+      "regex": "^/register(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/register(?:/)?$"
+    },
+    {
+      "page": "/tasks",
+      "regex": "^/tasks(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/tasks(?:/)?$"
+    },
+    {
+      "page": "/tasks/create",
+      "regex": "^/tasks/create(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/tasks/create(?:/)?$"
+    },
+    {
+      "page": "/tasks/edit",
+      "regex": "^/tasks/edit(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/tasks/edit(?:/)?$"
+    },
+    {
+      "page": "/Tasks",
+      "regex": "^/Tasks(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/Tasks(?:/)?$"
+    },
+    {
+      "page": "/UpdateTask",
+      "regex": "^/UpdateTask(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/UpdateTask(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSuffix": ".prefetch.rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments"
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}
